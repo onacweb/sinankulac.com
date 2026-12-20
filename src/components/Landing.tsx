@@ -158,9 +158,8 @@ export default function Landing({ onAdminClick }: Props) {
       <section className="mx-auto max-w-7xl px-4 pt-12 sm:px-8" aria-label="Randevu bilgileri">
         <div className="grid gap-4 rounded-2xl border border-gold-500/20 bg-neutral-900/70 p-6 md:grid-cols-3">
           <div><p className="text-sm text-gold-400">Randevu Takvimi</p><p className="mt-1 font-semibold">3 yıl ileriye kadar rezervasyon</p></div>
-          <div><p className="text-sm text-gold-400">Çalışma Saatleri</p><p className="mt-1 font-semibold">Her gün 09.00 – 19.20</p></div>
+          <div><p className="text-sm text-gold-400">Çalışma Saatleri</p><p className="mt-1 font-semibold">Her gün 09.00 – 19.20 Pazar günleri kapalıyız </p></div>
           <div><p className="text-sm text-gold-400">Randevu Aralıkları</p><p className="mt-1 font-semibold">20 dakikada bir</p></div>
-           <div><p className="text-sm text-gold-400">Randevu Aralıkları</p><p className="mt-1 font-semibold">Pazar günleri kapalıyız </p></div>
         </div>
       </section>
 
