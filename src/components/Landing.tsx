@@ -29,7 +29,7 @@ const SHOP_IMG =
   'https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&w=1200';
 
 const SALON_MAPS_LINK = 'https://www.google.com/maps/place/%C4%B0maj+Erkek+Kuaf%C3%B6r%C3%BC/@40.7670274,29.948331,17z/data=!3m1!4b1!4m6!3m5!1s0x14cb4f8cfe91fd3d:0xf1f7da8e2ae95086!8m2!3d40.7670274!4d29.948331!16s%2Fg%2F11gwmhl937';
-const SALON_ADDRESS = 'Yahya Kaptan Mah. Şehit Ergün Köncü Sk. No:10/D, 41050 İzmit / Kocaeli';
+const SALON_ADDRESS = 'Kadıköy Mahallesi Beycan Sk. No:5/A, 41050 İzmit / Kocaeli';
 
 const services = [
   { icon: Scissors, title: 'Saç Kesimi', desc: 'Modern ve klasik kesim stilleri' },
