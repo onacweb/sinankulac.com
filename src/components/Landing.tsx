@@ -160,6 +160,7 @@ export default function Landing({ onAdminClick }: Props) {
           <div><p className="text-sm text-gold-400">Randevu Takvimi</p><p className="mt-1 font-semibold">3 yıl ileriye kadar rezervasyon</p></div>
           <div><p className="text-sm text-gold-400">Çalışma Saatleri</p><p className="mt-1 font-semibold">Her gün 09.00 – 19.20</p></div>
           <div><p className="text-sm text-gold-400">Randevu Aralıkları</p><p className="mt-1 font-semibold">20 dakikada bir</p></div>
+           <div><p className="text-sm text-gold-400">Randevu Aralıkları</p><p className="mt-1 font-semibold">Pazar günleri kapalıyız </p></div>
         </div>
       </section>
 
