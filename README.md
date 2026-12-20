@@ -1,2 +1,0 @@
-# sinankulac
-Berber Randevu sistemi
